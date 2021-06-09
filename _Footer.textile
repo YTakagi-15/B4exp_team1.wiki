@@ -1,2 +1,3 @@
 B4実験テーマBグループ1(5/27~6/3)
 目的：MPPCのフォトン取得数の、MPPCにかける電圧による寄与を調べた
+"実験結果":https://github.com/YTakagi-15/B4exp_team1/blob/main/plascin/jikkenn%20photon.png
