@@ -1,3 +1,5 @@
+<!--
+
 # B4実験テーマBグループ1(5/27~6/3)
 目的. MPPCの平均フォトン取得数の、MPPCへの印加電圧による寄与を調べた
 
@@ -10,3 +12,4 @@
 
 
 ![実験結果](https://github.com/YTakagi-15/B4exp_team1/blob/main/plascin/jikkenn%20photon.png)
+-->
