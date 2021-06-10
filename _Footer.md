@@ -9,4 +9,4 @@
 5. 2~4の作業を各チャンネル、各印加電圧で行い、横軸印加電圧、縦軸平均フォトン数のグラフにプロットした
 
 
-![実験結果](!https://github.com/YTakagi-15/B4exp_team1/blob/main/plascin/jikkenn%20photon.png(実験結果)!)
+![実験結果](https://github.com/YTakagi-15/B4exp_team1/blob/main/plascin/jikkenn%20photon.png)
